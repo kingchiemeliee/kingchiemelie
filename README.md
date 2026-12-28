@@ -1,6 +1,6 @@
 # kingchiemelie
 # 💫 About Me:
-👋 Hi, I’m Chiemelie Eze, a Front-End Developer, UI/UX Designer and Software QA Specialist passionate about artificial intelligence, digital forensics and building intuitive digital experiences.<br><br>🔭 I’m currently working on Synthora, an AI-powered multimedia authentication and deepfake detection platform.<br><br>👯 I’m looking to collaborate on AI-driven applications, open-source projects, web development and intelligent automation.<br><br>🤝 I’m looking for help with advanced machine learning, computer vision and scalable AI integration.<br><br>🌱 I’m currently exploring machine learning, full-stack development, AI model evaluation and digital forensics.<br><br>💬 Ask me about JavaScript, React, HTML, CSS, Figma, UI/UX design, software testing and AI evaluation.<br><br>⚡ Fun fact: I enjoy breaking software to understand how to build it better.
+I’m Chiemelie Eze, a front-end developer and UI/UX designer with a background in software quality assurance and AI evaluation. I’m currently building Synthora, an AI-powered platform for multimedia authentication and deepfake detection. My interests span artificial intelligence, digital forensics and computer vision, with a focus on building intuitive, reliable digital products.
 
 
 ## 🌐 Socials:
@@ -16,4 +16,4 @@
 ---
 [![](https://komarev.com/ghpvc/?username=Kingchiemeliee&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
